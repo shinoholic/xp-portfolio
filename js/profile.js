@@ -27,8 +27,8 @@ window.PROFILE = {
      Site: browser tab title, logo text, theme colours
      -------------------------------------------------------------------- */
   site: {
-    title: 'Aegis — mescomputer',
-    brand: 'mescomputer',          // text of the logo button in the taskbar
+    title: 'Aegis',
+    brand: 'itsfizys',          // text of the logo button in the taskbar
     themes: [                      // one is picked at random on each visit
       { d: '#1d7f7a', b: '#0a4f4b' },
       { d: '#2b4c9b', b: '#14275a' },
@@ -55,9 +55,9 @@ window.PROFILE = {
      Hero: the first window
      -------------------------------------------------------------------- */
   hero: {
-    windowTitle: 'Aegis — mescomputer',
+    windowTitle: 'Aegis',
     name: 'Aegis',
-    handle: '@mescomputer',
+    handle: '@itsfizys',
     description: "In my free time I write code, help keep a few Discord communities running smoothly, and build bots on the side. No grand plan here, I just try to do the things I'm working on properly.",
     buttons: [
       {
@@ -198,5 +198,5 @@ window.PROFILE = {
   /* --------------------------------------------------------------------
      Footer status bar
      -------------------------------------------------------------------- */
-  footer: '© 2026 Aegis · mescomputer'
+  footer: '© 2026 Aegis · itsfizys'
 };
