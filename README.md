@@ -2,6 +2,10 @@
 
 A retro desktop-style personal portfolio page. It runs as a static site.
 
+## Preview
+
+![Portfolio screenshot](assets/screenshot.png)
+
 ## Credits
 
 - Developer: itsfizys
@@ -15,6 +19,7 @@ A retro desktop-style personal portfolio page. It runs as a static site.
 - `js/main.js` - builds the page from `js/profile.js` and adds the "Read more" toggle.
 - `js/theme.js` - picks a random theme colour on each visit.
 - `assets/icons.svg` - icon set used by the page.
+- `assets/screenshot.png` - preview image for this README.
 
 ## Edit the content
 
