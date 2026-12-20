@@ -28,7 +28,7 @@ window.PROFILE = {
      -------------------------------------------------------------------- */
   site: {
     title: 'Aegis',
-    brand: 'itsfizys',          // text of the logo button in the taskbar
+    brand: 'shinoholic',          // text of the logo button in the taskbar
     themes: [                      // one is picked at random on each visit
       { d: '#1d7f7a', b: '#0a4f4b' },
       { d: '#2b4c9b', b: '#14275a' },
@@ -57,7 +57,7 @@ window.PROFILE = {
   hero: {
     windowTitle: 'Aegis',
     name: 'Aegis',
-    handle: '@itsfizys',
+    handle: '@shinoholic',
     description: "In my free time I write code, help keep a few Discord communities running smoothly, and build bots on the side. No grand plan here, I just try to do the things I'm working on properly.",
     buttons: [
       {
@@ -198,5 +198,5 @@ window.PROFILE = {
   /* --------------------------------------------------------------------
      Footer status bar
      -------------------------------------------------------------------- */
-  footer: '© 2026 Aegis · itsfizys'
+  footer: '© 2026 Aegis · shinoholic'
 };

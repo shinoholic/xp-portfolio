@@ -8,7 +8,7 @@ A retro desktop-style personal portfolio page. It runs as a static site.
 
 ## Credits
 
-- Developer: itsfizys
+- Developer: shinoholic
 - Original website and its credits: https://xp.mescomputer.com.tr/
 
 ## Files
